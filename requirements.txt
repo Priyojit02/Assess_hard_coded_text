@@ -1,0 +1,5 @@
+uvicorn 
+pydantic
+typing
+uvicorn 
+fastapi
